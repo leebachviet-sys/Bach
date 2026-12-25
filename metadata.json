@@ -1,0 +1,6 @@
+{
+  "name": "BioLab",
+  "description": "Nền tảng học tập Sinh học tương tác: chuyên đề trọng tâm, công cụ phiên mã & dịch mã ADN, flashcards thuật ngữ 3D và trắc nghiệm nhanh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
